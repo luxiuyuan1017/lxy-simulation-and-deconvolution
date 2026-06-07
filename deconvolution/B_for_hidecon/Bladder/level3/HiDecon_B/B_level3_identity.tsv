@@ -1,0 +1,5 @@
+	Hematopoietic_lineage	Fibroblast_lineage	bladder_urothelial_cell	Vascular_mural_lineage
+Hematopoietic_lineage	1	0	0	0
+Fibroblast_lineage	0	1	0	0
+bladder_urothelial_cell	0	0	1	0
+Vascular_mural_lineage	0	0	0	1

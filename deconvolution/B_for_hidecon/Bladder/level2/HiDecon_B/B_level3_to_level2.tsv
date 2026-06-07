@@ -1,0 +1,5 @@
+	Lymphocyte	macrophage	myofibroblast_cell	bladder_urothelial_cell	smooth_muscle_cell	fibroblast	pericyte_cell	mast_cell
+Hematopoietic_lineage	1	1	0	0	0	0	0	1
+Fibroblast_lineage	0	0	1	0	0	1	0	0
+bladder_urothelial_cell	0	0	0	1	0	0	0	0
+Vascular_mural_lineage	0	0	0	0	1	0	1	0

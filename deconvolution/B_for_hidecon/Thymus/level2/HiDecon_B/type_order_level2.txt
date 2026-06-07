@@ -1,0 +1,6 @@
+medullary_thymic_epithelial_cell
+fibroblast
+Myeloid_lineage
+vascular_associated_smooth_muscle_cell
+plasma_cell
+Endothelial_lineage

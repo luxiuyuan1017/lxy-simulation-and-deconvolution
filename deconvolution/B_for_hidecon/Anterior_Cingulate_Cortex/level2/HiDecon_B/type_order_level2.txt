@@ -1,0 +1,8 @@
+CGE_derived_interneurons
+Glutamatergic_cortical_neurons
+astrocyte_of_the_cerebral_cortex
+Vascular / mesenchymal lineage
+microglial_cell
+oligodendrocyte
+oligodendrocyte_precursor_cell
+MGE_derived_interneurons

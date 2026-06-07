@@ -1,0 +1,7 @@
+	medullary_thymic_epithelial_cell	fibroblast	macrophage	vascular_associated_smooth_muscle_cell	plasma_cell	vein_endothelial_cell	capillary_endothelial_cell	endothelial_cell_of_artery	monocyte
+medullary_thymic_epithelial_cell	1	0	0	0	0	0	0	0	0
+fibroblast	0	1	0	0	0	0	0	0	0
+Myeloid_lineage	0	0	1	0	0	0	0	0	1
+vascular_associated_smooth_muscle_cell	0	0	0	1	0	0	0	0	0
+plasma_cell	0	0	0	0	1	0	0	0	0
+Endothelial_lineage	0	0	0	0	0	1	1	1	0

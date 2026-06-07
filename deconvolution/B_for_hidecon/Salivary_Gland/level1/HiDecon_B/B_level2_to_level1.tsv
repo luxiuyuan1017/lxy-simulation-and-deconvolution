@@ -1,0 +1,8 @@
+	acinar_cell_of_salivary_gland	pericyte_cell	mature_NK_T_cell	fibroblast	endothelial_cell_of_lymphatic_vessel	adventitial_cell	endothelial_cell	monocyte	duct_epithelial_cell	basal_cell
+Luminal_secretory_epithelium	1	0	0	0	0	0	0	0	1	0
+pericyte_cell	0	1	0	0	0	0	0	0	0	0
+mature_NK_T_cell	0	0	1	0	0	0	0	0	0	0
+Fibroblast_lineage	0	0	0	1	0	1	0	0	0	0
+Endothelial_lineage	0	0	0	0	1	0	1	0	0	0
+monocyte	0	0	0	0	0	0	0	1	0	0
+basal_cell	0	0	0	0	0	0	0	0	0	1

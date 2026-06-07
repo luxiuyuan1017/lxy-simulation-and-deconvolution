@@ -1,0 +1,11 @@
+mesenchymal_stem_cell
+skeletal_muscle_satellite_stem_cell
+capillary_endothelial_cell
+pericyte_cell
+fast_muscle_cell
+macrophage
+endothelial_cell_of_vascular_tree
+slow_muscle_cell
+endothelial_cell_of_artery
+tendon_cell
+endothelial_cell_of_lymphatic_vessel

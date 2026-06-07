@@ -1,0 +1,7 @@
+	B_cell	T_cell	plasma_cell	neutrophil	Mononuclear_phagocyte	mast_cell
+B_cell	1	0	0	0	0	0
+T_cell	0	1	0	0	0	0
+plasma_cell	0	0	1	0	0	0
+neutrophil	0	0	0	1	0	0
+Mononuclear_phagocyte	0	0	0	0	1	0
+mast_cell	0	0	0	0	0	1

@@ -1,0 +1,9 @@
+medullary_thymic_epithelial_cell
+fibroblast
+macrophage
+vascular_associated_smooth_muscle_cell
+plasma_cell
+vein_endothelial_cell
+capillary_endothelial_cell
+endothelial_cell_of_artery
+monocyte

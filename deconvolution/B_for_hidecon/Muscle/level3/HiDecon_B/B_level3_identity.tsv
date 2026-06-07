@@ -1,0 +1,6 @@
+	Mesenchymal_stromal_lineage	Myogenic_lineage	Vascular_lineage	pericyte_cell	macrophage
+Mesenchymal_stromal_lineage	1	0	0	0	0
+Myogenic_lineage	0	1	0	0	0
+Vascular_lineage	0	0	1	0	0
+pericyte_cell	0	0	0	1	0
+macrophage	0	0	0	0	1

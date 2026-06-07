@@ -1,0 +1,8 @@
+	Luminal_secretory_epithelium	pericyte_cell	mature_NK_T_cell	Fibroblast_lineage	Endothelial_lineage	monocyte	basal_cell
+Luminal_secretory_epithelium	1	0	0	0	0	0	0
+pericyte_cell	0	1	0	0	0	0	0
+mature_NK_T_cell	0	0	1	0	0	0	0
+Fibroblast_lineage	0	0	0	1	0	0	0
+Endothelial_lineage	0	0	0	0	1	0	0
+monocyte	0	0	0	0	0	1	0
+basal_cell	0	0	0	0	0	0	1

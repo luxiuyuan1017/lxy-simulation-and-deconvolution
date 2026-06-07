@@ -1,0 +1,9 @@
+	lamp5_gabaergic_cortical_interneuron	sncg_gabaergic_cortical_interneuron	caudal_ganglionic_eminence_derived_gabaergic_cortical_interneuron	vip_gabaergic_cortical_interneuron	l5_extratelencephalic_projecting_glutamatergic_cortical_neuron	near_projecting_glutamatergic_cortical_neuron	corticothalamic_projecting_glutamatergic_cortical_neuron	l6b_glutamatergic_cortical_neuron	astrocyte_of_the_cerebral_cortex	cerebral_cortex_endothelial_cell	vascular_leptomeningeal_cell	microglial_cell	oligodendrocyte	oligodendrocyte_precursor_cell	chandelier_pvalb_gabaergic_cortical_interneuron	pvalb_gabaergic_cortical_interneuron	sst_gabaergic_cortical_interneuron
+CGE_derived_interneurons	1	1	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+Glutamatergic_cortical_neurons	0	0	0	0	1	1	1	1	0	0	0	0	0	0	0	0	0
+astrocyte_of_the_cerebral_cortex	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0
+Vascular / mesenchymal lineage	0	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0
+microglial_cell	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+oligodendrocyte	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0
+oligodendrocyte_precursor_cell	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+MGE_derived_interneurons	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	1	1

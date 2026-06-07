@@ -1,0 +1,9 @@
+T_cell
+macrophage
+myofibroblast_cell
+bladder_urothelial_cell
+smooth_muscle_cell
+fibroblast
+pericyte_cell
+mast_cell
+mature_NK_T_cell

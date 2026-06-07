@@ -1,0 +1,8 @@
+mesenchymal_stem_cell
+skeletal_muscle_satellite_stem_cell
+Blood_vascular_endothelial
+pericyte_cell
+Skeletal_myocyte
+macrophage
+tendon_cell
+endothelial_cell_of_lymphatic_vessel

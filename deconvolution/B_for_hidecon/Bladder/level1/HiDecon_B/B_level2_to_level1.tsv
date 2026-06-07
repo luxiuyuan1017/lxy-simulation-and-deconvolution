@@ -1,0 +1,9 @@
+	T_cell	macrophage	myofibroblast_cell	bladder_urothelial_cell	smooth_muscle_cell	fibroblast	pericyte_cell	mast_cell	mature_NK_T_cell
+Lymphocyte	1	0	0	0	0	0	0	0	1
+macrophage	0	1	0	0	0	0	0	0	0
+myofibroblast_cell	0	0	1	0	0	0	0	0	0
+bladder_urothelial_cell	0	0	0	1	0	0	0	0	0
+smooth_muscle_cell	0	0	0	0	1	0	0	0	0
+fibroblast	0	0	0	0	0	1	0	0	0
+pericyte_cell	0	0	0	0	0	0	1	0	0
+mast_cell	0	0	0	0	0	0	0	1	0

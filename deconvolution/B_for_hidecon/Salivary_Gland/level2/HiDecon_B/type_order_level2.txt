@@ -1,0 +1,7 @@
+Luminal_secretory_epithelium
+pericyte_cell
+mature_NK_T_cell
+Fibroblast_lineage
+Endothelial_lineage
+monocyte
+basal_cell

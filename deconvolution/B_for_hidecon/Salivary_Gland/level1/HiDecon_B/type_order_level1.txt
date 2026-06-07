@@ -1,0 +1,10 @@
+acinar_cell_of_salivary_gland
+pericyte_cell
+mature_NK_T_cell
+fibroblast
+endothelial_cell_of_lymphatic_vessel
+adventitial_cell
+endothelial_cell
+monocyte
+duct_epithelial_cell
+basal_cell
